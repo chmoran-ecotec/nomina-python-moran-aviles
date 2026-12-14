@@ -1,8 +1,8 @@
 # Sistema de nómina en Python
 
-**Autor:** TU NOMBRE Y APELLIDO
-**Asignatura:** Programación I – Universidad Ecotec
-**Actividad:** Integradora – Unidad 2
+**Autor:** CHARLES ANTHONY MORAN AVILES
+**Asignatura:** Programación I - Universidad Ecotec
+**Actividad:** Integradora - Unidad 2
 
 ## Descripción
 
