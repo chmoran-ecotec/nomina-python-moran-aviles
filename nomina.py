@@ -40,9 +40,12 @@ def pedir_texto(mensaje):
     """Pide un texto que no puede estar vacío."""
     while True:
         texto = input(mensaje).strip()
-        if texto != "":
+        if texto == "":
+            print("ERROR: este dato no puede quedar vacío. Intente de nuevo.")
+        elif texto.replace(" ", "").isalpha():
             return texto
-        print("  ERROR: este dato no puede quedar vacío. Intente de nuevo.")
+        else:
+            print("ADVERTENCIA : El texto solo debe contener letras. Intente nuevamente.")
 
 
 # ----------------------------------------------------------------------
