@@ -1,0 +1,8 @@
+# Archivos generados por PyInstaller (no deben subirse a GitHub)
+build/
+dist/
+*.spec
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
