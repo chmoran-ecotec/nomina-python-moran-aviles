@@ -23,12 +23,8 @@ Es necesario tener Python 3 instalado.
 
 ![Recibo generado](captura_recibo.png)
 
-> Sube tu captura al repositorio con el nombre `captura_recibo.png`.
-
 ## Mejoras de los colaboradores
 
 | Colaborador | Usuario de GitHub | Mejora realizada | Commit |
 |---|---|---|---|
-| Nombre del compañero 1 | usuario1 | Describe la mejora | [Ver commit](ENLACE_AL_COMMIT) |
-| Nombre del compañero 2 | usuario2 | Describe la mejora | [Ver commit](ENLACE_AL_COMMIT) |
-| Nombre del compañero 3 | usuario3 | Describe la mejora | [Ver commit](ENLACE_AL_COMMIT) |
+| darioibanez | darioibanez | Valida que el nombre y el cargo contengan solo letras | [Ver commit](https://github.com/chmoran-ecotec/nomina-python-moran-aviles/commit/97c0a710e37989712704bf6d5a4eb34dfb8e13b7) |
